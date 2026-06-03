@@ -4,4 +4,6 @@ npx likec4 export png - Экспортирует схему в PNG наприм�
 
 npx likec4 build - Генерирует статический HTML-сайт с полной интерактивной архитектурой.
 
-likec4 format - Автоматически форматирует ваш .c4 файл (как Prettier для JS).
+likec4 format - Автоматически форматирует ваш .c4 файл (как Prettier для JS).\
+
+npx likec4 build -i TLS_Edge_Termination.c4 ./dist
